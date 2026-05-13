@@ -1,0 +1,31 @@
+C:\Users\Admin\source\repos\University Registration System\University Registration System\obj\Debug\University Registration System.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\University Registration System\University Registration System\obj\Debug\University_Registration_System.Properties.Resources.resources
+C:\Users\Admin\source\repos\University Registration System\University Registration System\obj\Debug\University Registration System.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\University Registration System\University Registration System\obj\Debug\University Registration System.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\University Registration System\University Registration System\bin\Debug\University Registration System.exe.config
+C:\Users\Admin\source\repos\University Registration System\University Registration System\bin\Debug\University Registration System.exe
+C:\Users\Admin\source\repos\University Registration System\University Registration System\bin\Debug\University Registration System.pdb
+C:\Users\Admin\source\repos\University Registration System\University Registration System\obj\Debug\University Registration System.exe
+C:\Users\Admin\source\repos\University Registration System\University Registration System\obj\Debug\University Registration System.pdb
+C:\Users\Admin\source\repos\University Registration System\University Registration System\obj\Debug\University_Registration_System.Dialogs.Print1.resources
+C:\Users\Admin\source\repos\University Registration System\University Registration System\obj\Debug\University_Registration_System.Dialogs.ReportForm.resources
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\obj\Debug\University Registration System.csproj.AssemblyReference.cache
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\obj\Debug\University Registration System.exe
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\obj\Debug\University Registration System.pdb
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\bin\Debug\University Registration System.exe.config
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\bin\Debug\University Registration System.exe
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\bin\Debug\University Registration System.pdb
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\obj\Debug\University_Registration_System.Dialogs.Print1.resources
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\obj\Debug\University_Registration_System.Properties.Resources.resources
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\obj\Debug\University Registration System.csproj.GenerateResource.cache
+C:\Users\Aljer Haz Guira\Downloads\drive-download-20260512T205609Z-3-001\University Registration System\obj\Debug\University Registration System.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\URS\University Registration System\bin\Debug\University Registration System.exe.config
+C:\Users\Admin\Downloads\URS\University Registration System\bin\Debug\University Registration System.exe
+C:\Users\Admin\Downloads\URS\University Registration System\bin\Debug\University Registration System.pdb
+C:\Users\Admin\Downloads\URS\University Registration System\obj\Debug\University Registration System.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\URS\University Registration System\obj\Debug\University_Registration_System.Dialogs.Print1.resources
+C:\Users\Admin\Downloads\URS\University Registration System\obj\Debug\University_Registration_System.Properties.Resources.resources
+C:\Users\Admin\Downloads\URS\University Registration System\obj\Debug\University Registration System.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\URS\University Registration System\obj\Debug\University Registration System.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\URS\University Registration System\obj\Debug\University Registration System.exe
+C:\Users\Admin\Downloads\URS\University Registration System\obj\Debug\University Registration System.pdb
